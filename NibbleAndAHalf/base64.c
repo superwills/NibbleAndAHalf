@@ -363,6 +363,7 @@ int base64integrity( const char *ascii, int len )
   // If the length is not a multiple of 4, it's invalid base64.
   // Here, the empty string will be valid base64 because it represents empty data.
   if( len % 4 )  return 0;
+  if( len == 0 )  return 1;
     
   // LOOKING FOR BAD CHARACTERS
   int i;
