@@ -23,6 +23,7 @@ int main( int argc, char** argv )
   
   testBase64String( "hi there aardvark!! @#$**&^)" );
   testBase64String( "" ); // sweet empty string test case
+  testBase64( "", 0 );
   
   testUnbase64WithBadAscii();
   testUnbase64WithBadLength();
